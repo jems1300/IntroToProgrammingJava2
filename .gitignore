@@ -1,7 +1,0 @@
-# IntelliJ IDEA
-*.iml
-.idea/
-out/
-
-# Compiled Java files
-*.class
